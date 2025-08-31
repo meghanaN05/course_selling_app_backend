@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 
 // Connect to MongoDB
-mongoose.connect('mongodb+srv://meghananoochila:Meghana%402005@cluster0.ayn6yeh.mongodb.net/userappnew');
+mongoose.connect('');
 
 // Define schemas
 const AdminSchema = new mongoose.Schema({
